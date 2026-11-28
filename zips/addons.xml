@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.9.0" provider-name="JellyfinSync">
+<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.10.0" provider-name="JellyfinSync">
 
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
@@ -24,7 +24,8 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="cs">Synchronizace Jellyfin knihovny do Kodi</summary>
     <description lang="cs">Stáhne filmy a seriály z Jellyfin serveru a zapíše je přímo do Kodi databáze. Automatický sync každý den ve 2:00 ráno.</description>
-    <news>1.9.0: Lehký režim pro pomalá zařízení s malým úložištěm (Nastavení &gt; Lehký režim): synchronizuje jen názvy filmů, seriálů a epizod (+ rok a číslo dílu), bez popisů, obrázků, ID a verzí filmů, takže databáze zůstane malá a synchronizace je rychlá. Počítá se skinem Estuary, položka menu Vzhled se skryje. Po přepnutí režimu se první aktualizace sama změní na plnou synchronizaci; při zapnutí lehkého režimu se odstraní adresy náhledů z Jellyfinu.
+    <news>1.10.0: CZ dabing (Nastavení &gt; CZ dabing): štítek "CZ dabing" u filmů a seriálů s českou zvukovou stopou (seriál stačí s jedním dílem) a značka CZ na plakátech ve skinu Arctic Fuse 3, i ve widgetech TMDb Helperu u titulů z knihovny. Synchronizace k tomu stahuje i údaje o zvukových stopách (první potrvá déle). Úprava skinu jde vypnout, po aktualizaci skinu ji doplněk doplní znovu.
+1.9.0: Lehký režim pro pomalá zařízení s malým úložištěm (Nastavení &gt; Lehký režim): synchronizuje jen názvy filmů, seriálů a epizod (+ rok a číslo dílu), bez popisů, obrázků, ID a verzí filmů, takže databáze zůstane malá a synchronizace je rychlá. Počítá se skinem Estuary, položka menu Vzhled se skryje. Po přepnutí režimu se první aktualizace sama změní na plnou synchronizaci; při zapnutí lehkého režimu se odstraní adresy náhledů z Jellyfinu.
 1.8.0: Doplněk hlásí Jellyfinu přehrávání: na serveru je vidět "Právě se přehrává", ukládá se pozice pro pokračování a film se po zhlédnutí označí jako shlédnutý. Funguje jen pro filmy a seriály z tvého Jellyfinu, jde vypnout v nastavení (Přehrávání).
 1.7.8: Instalace skinu Arctic Fuse 3 po dokončení vrátí původní nastavení aktualizací doplňků (dřív zůstalo povolené "z jakéhokoli repozitáře"). Zálohu databáze přes cestu s mezerou nebo speciálními znaky (# ? %) už nic nerozbije.
 1.7.7: Bezpečnost a spolehlivost: API klíče, tokeny a hesla se maskují v logu Kodi; token z přihlášení se při přesměrování na jiný server neposílá dál; "Opravit databázi" před úpravou zálohuje databázi (bez zálohy se nespustí); adresa serveru se správně zapisuje do sources.xml i když obsahuje speciální znaky.
