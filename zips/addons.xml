@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.13.1" provider-name="JellyfinSync">
+<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.13.2" provider-name="JellyfinSync">
 
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
@@ -24,7 +24,8 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="cs">Synchronizace Jellyfin knihovny do Kodi</summary>
     <description lang="cs">Stáhne filmy a seriály z Jellyfin serveru a zapíše je přímo do Kodi databáze. Rychlá aktualizace po startu a každé 3 hodiny, plná synchronizace každý den ve 2:00 ráno.</description>
-    <news>1.13.1: Oprava zdvojených filmů, seriálů a dílů, když stejnou knihovnu Kodi plní i aplikace JellyKodiCinema na PC. Doplněk její záznamy pozná a převezme je, místo aby je založil znovu.
+    <news>1.13.2: Značka CZ je na plakátech i u seriálů v řadách a seznamech z knihovny Kodi (po příští synchronizaci).
+1.13.1: Oprava zdvojených filmů, seriálů a dílů, když stejnou knihovnu Kodi plní i aplikace JellyKodiCinema na PC. Doplněk její záznamy pozná a převezme je, místo aby je založil znovu.
 1.13.0: Verze se řadí podle tvých pravidel (Nastavení &gt; Výběr verzí): jazyk zvuku, nejvyšší rozlišení a největší velikost. Nové přehrání nejlepší verze bez ptaní v nabídce a v informacích ve skinu Arctic Fuse 3, volitelně i pro tlačítko Přehrát u titulů z TMDb. Doplněk si pamatuje, jakou verzi sis u filmu nebo seriálu vybral, a příště ji nabídne jako první.
 1.12.0: Výběr verze je ve skinu Arctic Fuse 3 první v nabídce, nově i ve vyhledávání, a v informacích o filmu a dílu přibylo tlačítko Verze (Nastavení &gt; Přehrávání, jde vypnout). Verze jdou vybrat i u dílů seriálů. Rozkoukaný film nebo díl nabídne pokračování od místa, kde jsi skončil. Seznam verzí ukazuje rozlišení, HDR, zvuk, jazyky, titulky a velikost.
 1.11.0: Lehčí start Kodi: rychlá aktualizace běží až 2 minuty po startu, aby nezdržovala načítání úvodní obrazovky. Nově se opakuje i za běhu každé 3 hodiny (Nastavení &gt; Automatická synchronizace, 0 = jen po startu), po probuzení zařízení z uspání počká 2 minuty. Automatická synchronizace počká na konec přehrávání. Když se nic nezměnilo, knihovna se neobnovuje a nic se neoznamuje.
