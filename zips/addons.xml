@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.14.0" provider-name="JellyfinSync">
+<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.14.1" provider-name="JellyfinSync">
 
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
@@ -24,7 +24,8 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="cs">Synchronizace Jellyfin knihovny do Kodi</summary>
     <description lang="cs">Stáhne filmy a seriály z Jellyfin serveru a zapíše je přímo do Kodi databáze. Rychlá aktualizace po startu a každé 3 hodiny, plná synchronizace každý den ve 2:00 ráno.</description>
-    <news>1.14.0: Vzhled Arctic Fuse 3 má nové rozložení se stránkami Domů, Filmy, Seriály a Trakt. Řady z knihovny a z TMDb Helperu jsou v názvu barevně odlišené. Název filmu a seriálu může být ve skinu jako text místo loga (Nastavení &gt; Vzhled).
+    <news>1.14.1: Doplněk Trakt pozná i verzi vybranou přes Jellyfin – vybrat verzi nebo přehrát nejlepší a zapíše ji jako zhlédnutou. V rozložení se stránkami se rozkoukané seriály berou z Traktu (přes TMDb Helper), takže není potřeba synchronizovat celou knihovnu.
+1.14.0: Vzhled Arctic Fuse 3 má nové rozložení se stránkami Domů, Filmy, Seriály a Trakt. Řady z knihovny a z TMDb Helperu jsou v názvu barevně odlišené. Název filmu a seriálu může být ve skinu jako text místo loga (Nastavení &gt; Vzhled).
 1.13.2: Značka CZ je na plakátech i u seriálů v řadách a seznamech z knihovny Kodi (po příští synchronizaci).
 1.13.1: Oprava zdvojených filmů, seriálů a dílů, když stejnou knihovnu Kodi plní i aplikace JellyKodiCinema na PC. Doplněk její záznamy pozná a převezme je, místo aby je založil znovu.
 1.13.0: Verze se řadí podle tvých pravidel (Nastavení &gt; Výběr verzí): jazyk zvuku, nejvyšší rozlišení a největší velikost. Nové přehrání nejlepší verze bez ptaní v nabídce a v informacích ve skinu Arctic Fuse 3, volitelně i pro tlačítko Přehrát u titulů z TMDb. Doplněk si pamatuje, jakou verzi sis u filmu nebo seriálu vybral, a příště ji nabídne jako první.
