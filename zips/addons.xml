@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.14.3" provider-name="JellyfinSync">
+<addon id="plugin.video.jellyfin_sync" name="Jellyfin Sync" version="1.14.4" provider-name="JellyfinSync">
 
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
@@ -24,7 +24,8 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="cs">Synchronizace Jellyfin knihovny do Kodi</summary>
     <description lang="cs">Stáhne filmy a seriály z Jellyfin serveru a zapíše je přímo do Kodi databáze. Rychlá aktualizace po startu a každé 3 hodiny, plná synchronizace každý den ve 2:00 ráno.</description>
-    <news>1.14.3: Na Trakt se zapíše i přehrání z okna informací o titulu. Trakt už po krátkém puštění neukazuje, že se titul pořád přehrává. Hlášky ukazují název titulu a po synchronizaci s Traktem kolik filmů a epizod přibylo.
+    <news>1.14.4: Souhrn synchronizace s Traktem je součástí hlášky o aktualizaci knihovny, hlášky se už nepřekrývají.
+1.14.3: Na Trakt se zapíše i přehrání z okna informací o titulu. Trakt už po krátkém puštění neukazuje, že se titul pořád přehrává. Hlášky ukazují název titulu a po synchronizaci s Traktem kolik filmů a epizod přibylo.
 1.14.2: Doplněk se umí sám přihlásit k Traktu (Nastavení &gt; Trakt) a zapisuje na něj přehrávání z knihovny i vybrané verze. Zhlédnuté a rozkoukané z Traktu doplní na pozadí do knihovny, synchronizace v doplňku Trakt už není potřeba. Řada Rozkoukané seriály je zase z knihovny.
 1.14.1: Doplněk Trakt pozná i verzi vybranou přes Jellyfin – vybrat verzi nebo přehrát nejlepší a zapíše ji jako zhlédnutou. V rozložení se stránkami se rozkoukané seriály berou z Traktu (přes TMDb Helper), takže není potřeba synchronizovat celou knihovnu.
 1.14.0: Vzhled Arctic Fuse 3 má nové rozložení se stránkami Domů, Filmy, Seriály a Trakt. Řady z knihovny a z TMDb Helperu jsou v názvu barevně odlišené. Název filmu a seriálu může být ve skinu jako text místo loga (Nastavení &gt; Vzhled).
